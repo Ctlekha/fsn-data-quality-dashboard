@@ -1,0 +1,3 @@
+Year,Original records,Training records,Validation records,Testing records,Test accuracy (%),F1-Macro (%),Balanced accuracy (%),Minority recall (%),ROC-AUC (%)
+2022,60737,10345,2587,3230,72.92,67.05,67.58,55.66,76.97
+2023,61377,10470,2618,3273,74.12,68.14,68.31,55.14,77.17
